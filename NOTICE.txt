@@ -1,0 +1,5 @@
+Lecture Q&A Assistant — original application code by Ammar, MIT License (see LICENSE).
+Built to work with LangChain, licensed under MIT.
+Attribution: LangChain — https://github.com/langchain-ai/langchain
+No upstream LangChain code is copied in this project; the optional adapter
+(lecture_qa/langchain_adapter.py) only imports its public Document API.
