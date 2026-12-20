@@ -1,0 +1,15 @@
+# Introduction to Machine Learning
+
+Machine learning is a method of data analysis that automates analytical model building. A model learns patterns from training data and uses those patterns to make predictions on new, unseen data. Supervised learning uses labelled examples, while unsupervised learning finds structure in unlabelled data.
+
+# Gradient Descent
+
+Gradient descent is an optimization algorithm used to minimize a loss function. At each step, the parameters move in the direction opposite to the gradient of the loss. The learning rate controls the size of each step: a learning rate that is too large can overshoot the minimum, while a learning rate that is too small makes training very slow.
+
+# Overfitting and Regularization
+
+Overfitting happens when a model memorizes the training data instead of learning general patterns, so it performs well on training data but poorly on new data. Regularization discourages overly complex models by adding a penalty term to the loss function. L2 regularization penalizes large weights, and dropout randomly disables neurons during training to reduce overfitting.
+
+# Train, Validation and Test Sets
+
+The training set is used to fit the model parameters. The validation set is used to tune hyperparameters such as the learning rate and to select the best model. The test set is held out until the very end and gives an unbiased estimate of performance on unseen data.
