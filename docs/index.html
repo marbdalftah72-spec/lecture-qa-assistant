@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lecture Q&amp;A Assistant — Ammar</title>
+<meta name="description" content="Offline lecture question answering with TF-IDF retrieval, a citation for every answer, and an honest refusal when the answer is not in the lectures. Pure Python 3.10+, zero core dependencies.">
+<meta property="og:title" content="Lecture Q&amp;A Assistant — Ammar">
+<meta property="og:description" content="Ask questions, get answers only from your own lecture material — with citations, and a refusal when out of scope.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://marbdalftah72-spec.github.io/lecture-qa-assistant/">
+<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
+<style>
+:root{--navy:#0f2a43;--blue:#2563eb;--amber:#f59e0b;--ink:#16202b;--muted:#52606d;--bg:#f6f8fb;--card:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+header{background:var(--navy);color:#fff;padding:2.5rem 1.25rem;text-align:center}
+header img{max-width:480px;width:100%;height:auto;border-radius:12px}
+h1{margin:1rem 0 .25rem;font-size:2rem}.tag{color:#cfe0f2;max-width:44rem;margin:0 auto}
+main{max-width:56rem;margin:0 auto;padding:1.5rem 1.25rem 3rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem}
+.card{background:var(--card);border:1px solid #dde5ee;border-top:4px solid var(--blue);border-radius:10px;padding:1rem 1.1rem}
+.card h2{font-size:1.05rem;margin:.1rem 0 .4rem}.card p{margin:0;color:var(--muted)}
+pre{background:var(--navy);color:#e8f0fa;padding:1rem;border-radius:10px;overflow-x:auto;font-size:.9rem}
+a{color:var(--blue)}nav a{display:inline-block;margin:.35rem .35rem 0 0;padding:.45rem .9rem;border:1px solid var(--blue);border-radius:999px;text-decoration:none;font-weight:600}
+nav a:hover{background:var(--blue);color:#fff}
+.badges img{height:20px;vertical-align:middle;margin-right:.35rem}
+footer{text-align:center;color:var(--muted);padding:1.5rem 1rem;border-top:1px solid #dde5ee}
+</style>
+</head>
+<body>
+<header>
+<img src="../assets/logo.svg" alt="Lecture Q&amp;A Assistant logo — an open book with a magnifying glass">
+<h1>Lecture Q&amp;A Assistant</h1>
+<p class="tag">Ask questions, get answers only from your own lecture material — with a citation for every sentence, and an honest refusal when the answer is not in the lectures.</p>
+</header>
+<main>
+<p class="badges">
+<img src="https://img.shields.io/badge/Python-3.10%2B-blue" alt="Python 3.10+">
+<img src="https://img.shields.io/badge/License-MIT-green" alt="License: MIT">
+<img src="https://img.shields.io/badge/core%20dependencies-zero-brightgreen" alt="Zero core dependencies">
+<img src="https://img.shields.io/badge/tests-21%20passing-brightgreen" alt="21 tests passing">
+</p>
+<div class="grid">
+<section class="card"><h2>Grounded by construction</h2><p>Answers are sentences lifted from your lectures, never generated text, so they cannot invent facts. No API key, no cloud, fully offline.</p></section>
+<section class="card"><h2>Citations always</h2><p>Every answer lists the source file, the lecture heading, the chunk id, and the similarity score, so you can verify it in seconds.</p></section>
+<section class="card"><h2>Refuses out of scope</h2><p>If nothing in the material passes the confidence threshold, it says so instead of guessing — ask it the capital of France and it declines.</p></section>
+<section class="card"><h2>Pure Python core</h2><p>Heading-aware chunking, a TF-IDF index with cosine search, and extractive answer assembly — standard library only, Python 3.10+. An optional bridge exports chunks as LangChain Document objects.</p></section>
+</div>
+<h2>Try it</h2>
+<pre>git clone https://github.com/marbdalftah72-spec/lecture-qa-assistant.git
+cd lecture-qa-assistant
+python3 main.py demo
+python3 main.py ask "What does the learning rate control?" --file data/sample_lecture.txt</pre>
+<h2>Explore</h2>
+<nav>
+<a href="https://github.com/marbdalftah72-spec/lecture-qa-assistant">Repository</a>
+<a href="https://github.com/marbdalftah72-spec/lecture-qa-assistant/blob/main/docs/ARCHITECTURE.md">Architecture</a>
+<a href="https://github.com/marbdalftah72-spec/lecture-qa-assistant/blob/main/docs/EVALUATION.md">Evaluation</a>
+<a href="https://github.com/marbdalftah72-spec/lecture-qa-assistant/blob/main/docs/API.md">Python API</a>
+<a href="https://marbdalftah72-spec.github.io/portfolio/">Portfolio</a>
+<a href="https://github.com/marbdalftah72-spec">GitHub</a>
+<a href="https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/">LinkedIn</a>
+</nav>
+</main>
+<footer>Built by Ammar — AI/ML and NLP software, Egypt.</footer>
+</body>
+</html>
