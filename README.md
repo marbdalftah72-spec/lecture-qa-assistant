@@ -263,3 +263,19 @@ run them. Current LinkedIn profile:
 
 With `tests/test_additional_examples.py`, the suite contains 23 tests:
 `python3 -m unittest discover -s tests -v`.
+
+## Evaluation and repository guide
+
+Two guides in `docs/` complete the picture above — how answer quality is
+measured, and how this repository itself is organised on GitHub:
+
+| Guide | What it covers |
+|---|---|
+| [`docs/EVALUATION.md`](docs/EVALUATION.md) | Measuring retrieval and refusal instead of eyeballing answers: Recall@k and MRR for whether the right chunk is found, citation coverage for whether every answer sentence carries a source, abstention accuracy for answering in-scope questions while refusing out-of-scope ones, and latency per `ask()` call. It also shows how to build a labelled question set and use it as a regression quality gate before and after changes to chunking, tokenization, TF-IDF weighting, or the `min_score` threshold. |
+| [`docs/github-features.md`](docs/github-features.md) | What is set up in this repository for GitHub Actions, Issues, pull requests, Discussions, Wiki, and Projects, with links to each area. |
+
+A change that raises recall but breaks abstention counts as a regression
+here: refusing a question the lectures cannot answer is a core feature of
+this assistant, not a side effect. Tune `min_score` on a labelled set
+rather than by feel, and add every real failure as a new labelled row so
+the same miss cannot silently return.
