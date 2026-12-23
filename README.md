@@ -3,20 +3,20 @@
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green)
 ![Dependencies](https://img.shields.io/badge/core%20dependencies-zero-brightgreen)
-![Tests](https://img.shields.io/badge/tests-9%20passing-brightgreen)
+![Tests](https://img.shields.io/badge/tests-21%20passing-brightgreen)
 
 **Ask questions, get answers only from your own lecture material — with a citation for every sentence, and an honest refusal when the answer is not in the lectures.**
 
 No API key. No cloud. No hallucinated facts. The core engine is pure Python standard library: heading-aware chunking, a TF-IDF index with cosine search, and extractive answer assembly that quotes the lecture itself. An optional bridge exports chunks as LangChain `Document` objects if you want to plug the same material into a LangChain retriever or chain.
 
-Built by **Ammar Studio** — AI engineering student, Egypt.
+Built by **Ammar** — AI/ML and NLP software, Egypt.
 [LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/) · [GitHub](https://github.com/marbdalftah72-spec)
 
 ---
 
 ## Why this exists
 
-Students re-read whole lecture notes to find one definition. Generic chatbots answer from memory and sometimes invent details that were never in the course. This assistant takes the opposite approach:
+Readers re-read whole lecture notes to find one definition. Generic chatbots answer from memory and sometimes invent details that were never in the course. This assistant takes the opposite approach:
 
 - **Grounded by construction** — answers are sentences lifted from your lectures, never generated text, so they cannot invent facts.
 - **Citations always** — every answer lists the source file, the lecture heading, the chunk id, and the similarity score, so you can verify it in seconds.
@@ -178,7 +178,7 @@ lecture-qa-assistant/
 │   ├── persistent_index.py
 │   └── custom_threshold.py
 ├── tests/
-│   └── test_lecture_qa.py      # 9 unit tests
+│   └── test_lecture_qa.py      # 21 unit tests (two files, see below)
 ├── requirements.txt            # core: none; optional langchain-core noted inside
 ├── NOTICE.txt                  # attribution
 └── LICENSE                     # MIT
@@ -191,7 +191,7 @@ python3 -m unittest discover -s tests -v
 ```
 
 ```text
-Ran 9 tests in 0.009s
+Ran 21 tests in 0.016s
 OK
 ```
 
@@ -216,3 +216,30 @@ Coverage: heading preservation, long-text splitting, invalid chunk arguments, in
 
 Original application code by **Ammar**, MIT License (see `LICENSE`).
 Built to work with [LangChain](https://github.com/langchain-ai/langchain) (MIT); no upstream code is copied — the optional adapter only imports its public `Document` API. See `NOTICE.txt`.
+
+## Documentation
+
+| Document | What it covers |
+|---|---|
+| [`docs/QUICKSTART.md`](docs/QUICKSTART.md) | 60-second setup, CLI reference, reading citations, troubleshooting |
+| [`docs/API.md`](docs/API.md) | `LectureQA`, `Answer`/`Citation`, `chunk_text`, `TfidfIndex`, LangChain bridge |
+| [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) | Pipeline design, data flow, stated limits |
+
+Two more runnable examples:
+
+| Example | What it shows |
+|---|---|
+| [`examples/multi_lecture.py`](examples/multi_lecture.py) | Several lecture sources in one index, citations labelled per source |
+| [`examples/arabic_lecture.py`](examples/arabic_lecture.py) | Arabic lecture text answered with citations, out-of-scope refusal |
+
+`tests/test_lecture_qa_extended.py` adds 12 tests on top of the original 9:
+multi-source citations, unique chunk ids across sources, Arabic questions and
+refusals, empty-index and high-threshold refusal, invalid search `k`,
+alphanumeric tokenization, heading-boundary chunking, and index save/load
+preserving source and heading — 21 tests in total, all passing with
+`python3 -m unittest discover -s tests -v`.
+
+The companion module in
+[`arabic-lecture-bm25-retrieval/`](arabic-lecture-bm25-retrieval/) provides
+offline BM25 retrieval over Arabic lecture text with its own tests and
+benchmark.
