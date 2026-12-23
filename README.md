@@ -10,7 +10,7 @@
 No API key. No cloud. No hallucinated facts. The core engine is pure Python standard library: heading-aware chunking, a TF-IDF index with cosine search, and extractive answer assembly that quotes the lecture itself. An optional bridge exports chunks as LangChain `Document` objects if you want to plug the same material into a LangChain retriever or chain.
 
 Built by **Ammar** — AI/ML and NLP software, Egypt.
-[LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/) · [GitHub](https://github.com/marbdalftah72-spec)
+[LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/) · [GitHub](https://github.com/marbdalftah72-spec)
 
 ---
 
@@ -290,17 +290,3 @@ Related NLP and retrieval work by Ammar, each with its own README, setup and lim
 | [![Arabic AI Research](https://img.shields.io/badge/Arabic_AI_Research-0a0e17?style=flat-square&logo=huggingface&logoColor=white)](https://github.com/marbdalftah72-spec/arabic-ai-research-platform) | Arabic NLP research workbench in pure Python: normalization, dialect ID, from-scratch embeddings/retrieval, RAG with citations, evaluation harness |
 | [![Translation Memory](https://img.shields.io/badge/Translation_Memory-0a0e17?style=flat-square&logo=googletranslate&logoColor=white)](https://github.com/marbdalftah72-spec/translation-memory-platform) | Dependency-free translation memory platform in pure Python: fuzzy matching, glossary enforcement, linguistic QA, TMX-like exchange |
 | [![Portfolio](https://img.shields.io/badge/Portfolio-0a0e17?style=flat-square&logo=githubpages&logoColor=white)](https://github.com/marbdalftah72-spec/portfolio) | Personal AI and systems engineering portfolio: interactive web showcase, architecture deck and project demos |
-
-## Tools and formats
-
-The core engine needs only the Python standard library (see the badges at the
-top of this README). The tools and formats below are the rest of what this
-repository actually uses, each with its official brand mark:
-
-| Tool / format | Where it is used here |
-|---|---|
-| ![LangChain](https://img.shields.io/badge/LangChain-optional_bridge-1C3C3C?style=flat&logo=langchain&logoColor=white) | Optional only: `lecture_qa/langchain_adapter.py` exports chunks as LangChain `Document` objects; the core never imports it |
-| ![Markdown](https://img.shields.io/badge/Markdown-lecture_input-000000?style=flat&logo=markdown&logoColor=white) | Lecture files may be Markdown; `#` headings mark sections and are preserved in citations |
-| ![JSON](https://img.shields.io/badge/JSON-index_persistence-000000?style=flat&logo=json&logoColor=white) | The TF-IDF index saves and loads as plain, inspectable JSON (`index.json`) |
-| ![GNU Bash](https://img.shields.io/badge/GNU_Bash-CLI_examples-4EAA25?style=flat&logo=gnubash&logoColor=white) | Every quick-start, ingest, ask and test command in this README is shown as a Bash session |
-| ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-repository_automation-2088FF?style=flat&logo=githubactions&logoColor=white) | Repository automation setup, documented in [docs/github-features.md](docs/github-features.md) |
