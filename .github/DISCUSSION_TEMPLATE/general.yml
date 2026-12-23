@@ -1,0 +1,20 @@
+title: "[General] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ![GitHub](https://img.shields.io/badge/GitHub-Discussions-1F883D?logo=github&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-Issues-181717?logo=github&logoColor=white)
+        Lecture question answering with BM25 retrieval, citations, and abstention when evidence is weak.
+        Use Discussions for questions and ideas; use Issues for confirmed bugs and planned work.
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Share context, links, and what you already tried.
+    validations:
+      required: true
+  - type: input
+    id: related
+    attributes:
+      label: Related link (optional)
+      description: Issue, pull request, or document this discussion relates to.

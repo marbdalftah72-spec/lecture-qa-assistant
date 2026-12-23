@@ -1,0 +1,40 @@
+name: Bug report
+description: Report a reproducible problem in Lecture Q&A Assistant
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ![GitHub](https://img.shields.io/badge/GitHub-Issues-181717?logo=github&logoColor=white) ![Git](https://img.shields.io/badge/Git-workflow-F05032?logo=git&logoColor=white)
+        Thanks for reporting. Lecture question answering with BM25 retrieval, citations, and abstention when evidence is weak.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the problem and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Run ...
+        2. Observe ...
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system, Python version, and commit or release if known.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues for the same problem.
+          required: true
+        - label: I removed passwords, tokens, and personal data from logs and screenshots.
+          required: true

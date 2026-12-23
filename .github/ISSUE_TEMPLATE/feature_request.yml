@@ -1,0 +1,36 @@
+name: Feature request
+description: Suggest an improvement for Lecture Q&A Assistant
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ![GitHub](https://img.shields.io/badge/GitHub-Issues-181717?logo=github&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-Projects-BF3989?logo=github&logoColor=white)
+        Lecture question answering with BM25 retrieval, citations, and abstention when evidence is weak.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or opportunity
+      description: What is hard today, and who benefits from solving it?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the smallest version that would already help.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Core logic
+        - Documentation
+        - Tests and quality
+        - User interface
+        - Other
+    validations:
+      required: true

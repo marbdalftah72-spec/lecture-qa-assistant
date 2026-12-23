@@ -1,0 +1,9 @@
+# ![GitHub](https://img.shields.io/badge/GitHub-Issues-181717?logo=github&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-Discussions-1F883D?logo=github&logoColor=white)
+blank_issues_enabled: true
+contact_links:
+  - name: Discussions
+    url: https://github.com/marbdalftah72-spec/lecture-qa-assistant/discussions
+    about: Ask questions, share ideas, and discuss design before opening an issue.
+  - name: Profile
+    url: https://github.com/marbdalftah72-spec
+    about: See the full project index and reading paths.
