@@ -243,3 +243,23 @@ The companion module in
 [`arabic-lecture-bm25-retrieval/`](arabic-lecture-bm25-retrieval/) provides
 offline BM25 retrieval over Arabic lecture text with its own tests and
 benchmark.
+
+## Logo and additional examples
+
+![Lecture Q&A Assistant logo](assets/logo.svg)
+
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat&logo=python&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-lecture--qa--assistant-181717?style=flat&logo=github&logoColor=white)
+![LinkedIn](https://img.shields.io/badge/LinkedIn-Ammar-0A66C2?style=flat&logo=linkedin&logoColor=white)
+
+| Example | What it shows |
+|---|---|
+| ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) [`examples/exam_review.py`](examples/exam_review.py) | Batch review questions with answered/refused coverage reporting |
+| ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) [`examples/citation_audit.py`](examples/citation_audit.py) | Verify citations against the indexed chunks |
+
+See [`docs/ADDITIONAL_EXAMPLES.md`](docs/ADDITIONAL_EXAMPLES.md) for how to
+run them. Current LinkedIn profile:
+[linkedin.com/in/ammar-abdelfattah-ai](https://www.linkedin.com/in/ammar-abdelfattah-ai/)
+
+With `tests/test_additional_examples.py`, the suite contains 23 tests:
+`python3 -m unittest discover -s tests -v`.
