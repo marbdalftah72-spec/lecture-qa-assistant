@@ -15,13 +15,13 @@ python3 -m unittest tests.test_alt_text -v
 
 | Surface | Images | Alt text in place |
 | --- | ---: | --- |
-| `README.md` | 14 | 4 header badges (Python, License: MIT, Dependencies, Tests), the project logo (`Lecture Q&A Assistant logo`), 3 profile badges (Python, GitHub, LinkedIn), 2 example-row Python badges, 4 linked featured-project badges (Arabic AI Support, Arabic AI Research, Translation Memory, Portfolio) |
+| `README.md` | 19 | 4 header badges (Python, License: MIT, Dependencies, Tests), the project logo (`Lecture Q&A Assistant logo`), 3 profile badges (Python, GitHub, LinkedIn), 2 example-row Python badges, 4 linked featured-project badges (Arabic AI Support, Arabic AI Research, Translation Memory, Portfolio), 5 tech-stack badges (LangChain, Markdown, JSON, GNU Bash, GitHub Actions) |
 | `web/README.md` | 4 | Python, HTML5, CSS3, JavaScript badges |
 | `docs/ASSETS.md` | 1 | `Lecture Q&A Assistant logo` |
 | `docs/index.html` | 5 | Logo described with its motif (`Lecture Q&A Assistant logo — an open book with a magnifying glass`) plus 4 badges with their values (`Python 3.10+`, `License: MIT`, `Zero core dependencies`, `21 tests passing`) |
 | `assets/logo.svg`, `assets/social-preview.svg` | 2 | `role="img"` with `aria-label` naming each graphic |
 
-That is 26 image instances, none with empty or missing alternative text.
+That is 31 image instances, none with empty or missing alternative text.
 The logo and social-preview graphics were also rendered and inspected:
 both show an open book with a magnifying glass beside the project name,
 which is what their labels describe.
