@@ -286,7 +286,5 @@ Related NLP and retrieval work by Ammar, each with its own README, setup and lim
 
 | Project | What it does |
 |---|---|
-| [![Arabic AI Support](https://img.shields.io/badge/Arabic_AI_Support-0a0e17?style=flat-square&logo=python&logoColor=white)](https://github.com/marbdalftah72-spec/arabic-ai-support-platform) | Arabic AI customer-support platform in pure Python: TF-IDF retrieval, cited answers and human escalation |
-| [![Arabic AI Research](https://img.shields.io/badge/Arabic_AI_Research-0a0e17?style=flat-square&logo=huggingface&logoColor=white)](https://github.com/marbdalftah72-spec/arabic-ai-research-platform) | Arabic NLP research workbench in pure Python: normalization, dialect ID, from-scratch embeddings/retrieval, RAG with citations, evaluation harness |
 | [![Translation Memory](https://img.shields.io/badge/Translation_Memory-0a0e17?style=flat-square&logo=googletranslate&logoColor=white)](https://github.com/marbdalftah72-spec/translation-memory-platform) | Dependency-free translation memory platform in pure Python: fuzzy matching, glossary enforcement, linguistic QA, TMX-like exchange |
 | [![Portfolio](https://img.shields.io/badge/Portfolio-0a0e17?style=flat-square&logo=githubpages&logoColor=white)](https://github.com/marbdalftah72-spec/portfolio) | Personal AI and systems engineering portfolio: interactive web showcase, architecture deck and project demos |
